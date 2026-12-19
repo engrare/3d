@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <!-- Instagram biyografi kısa bağlantısı (engrare.com/ig): ana sayfaya ?ig ile yönlendirir (2026-12-11, kullanıcı isteği; önceden figür sayfasına gidiyordu).
+         ?ig'yi index.html'in mecra betiği (mK) adresten siler ve ziyareti utm_source=instagram&utm_medium=bio sayar. Asıl yönlendireni olcum.js okusun diye
+         sessionStorage engrare_ref'e de bırakır (/urun/ sayfalarıyla aynı yöntem). Hedef değişirse yalnız aşağıdaki adresi değiştir. -->
+    <meta name="robots" content="noindex">
+    <title>Engrare</title>
+    <link rel="canonical" href="https://engrare.com/">
+    <noscript><meta http-equiv="refresh" content="0; url=/?ig"></noscript>
+    <script>try { sessionStorage.setItem('engrare_ref', document.referrer ? new URL(document.referrer).hostname : '-'); } catch (e) {} location.replace('/?ig');</script>
+</head>
+<body><a href="/?ig">Engrare</a></body>
+</html>
